@@ -89,7 +89,7 @@
     "brace-expansion@2": "^2.1.7",
     "brace-expansion@5": "^5.0.12",
     "cross-spawn": "~7.1.2",
-    "glob": "^14.0.2",
+    "glob": "~14.0.6",
     "graphql-middleware": {
       "@graphql-tools/delegate": "^12.2.0",
       "@graphql-tools/schema": "$@graphql-tools/schema"
